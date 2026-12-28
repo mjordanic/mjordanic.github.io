@@ -248,6 +248,47 @@
       ]
     },
     {
+      "slug": "job-search-claude",
+      "name": "Job search with Claude",
+      "kicker": "AI agents · Claude Code",
+      "summary": "A folder of plain-English playbooks and small scripts that lets Claude run a job search. It reads job alerts, finds each job on the employer's own site, scores it against your profile, tailors your CV and cover letter, and prepares a Gmail draft or a filled web form. Claude never presses Send or Submit; you do.",
+      "details": [
+        "Six playbooks and a rules file, about 12,000 words, hold the judgement; eleven scripts, about 1,900 lines, hold the bookkeeping. The Python part uses only the standard library.",
+        "Helpers on three Claude models: Haiku reads long e-mails and pages, Sonnet searches, scores and fills forms, Opus tailors the documents.",
+        "The tracker is one CSV file behind a strict script: it refuses a job without its reasoning, requirements, salary and eligibility, and recognises a job it has seen in the last 183 days.",
+        "Nothing is invented: every claim must come from the master CV or the profile, and what is missing goes into a list of gaps.",
+        "Claude Code blocks the Gmail connector's send, reply and forward tools by name. In the browser, only the written rule stops a click on Submit.",
+        "Used by one person so far, for remote tech roles from the EU. It needs a paid Claude plan, Gmail and LaTeX."
+      ],
+      "tech": [
+        "Claude Code",
+        "Python",
+        "Bash",
+        "Gmail connector",
+        "Claude in Chrome",
+        "LaTeX"
+      ],
+      "repo": "https://github.com/mjordanic/job-search-claude",
+      "live": null,
+      "liveNote": "Runs on your own computer in Claude Code; there is no hosted demo.",
+      "posts": [
+        {
+          "title": "You Press Send: A Job Search Run From a Folder of Text Files",
+          "url": "https://lamis-technologies.hr/blog/job-search-playbooks/"
+        }
+      ],
+      "images": [
+        {
+          "file": "pipeline.png",
+          "alt": "Flow diagram of Job search with Claude. Job-alert e-mails and other sources lead to find and score, then to the tracker and shortlist. You choose the jobs; Claude prepares the documents and scripts check them. When you ask, an e-mail job becomes a Gmail draft and a form job a filled web form, and you press Send or Submit."
+        },
+        {
+          "file": "results-page.png",
+          "alt": "The results page of a search with made-up jobs: a table with three jobs, their scores 84, 71 and 28, a recommendation, reasoning, summary and requirements, a second table with one job found only on a job board, and a text box with the request to paste into Claude."
+        }
+      ]
+    },
+    {
       "slug": "keepfinch",
       "name": "Keepfinch",
       "kicker": "Mobile app · offline-first · React Native",
